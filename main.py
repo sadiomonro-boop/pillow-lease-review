@@ -8,9 +8,9 @@ import os
 import sys
 
 LINE = (
-    "4/5: My name is the Wi-Fi password, changed monthly like I leaked "
-    "it to the neighbour's cat; still, he sleeps diagonal so I keep "
-    "the pillow. Would renew."
+    "4/5: Monthly he demotes me from Wi-Fi password, like I leaked it "
+    "to the neighbor's cat; still, he sleeps diagonal so my pillow "
+    "stays mine. Would renew."
 )
 
 DEFAULT_OUTPUT = "/output/entry.txt"
